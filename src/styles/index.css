@@ -1,15 +1,22 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-html, body {
+@import "tailwindcss";
+ 
+@theme {
+  --color-black: #030740;
+  /* Dito na inilalagay ang custom colors sa v4! */
+}
+ 
+html,
+body {
   height: 100%;
   margin: 0;
 }
-
+ 
 #root {
   height: 100%;
   display: flex;
-  flex-direction: row; /* sidebar + content side by side */
+  flex-direction: row;
   box-sizing: border-box;
 }
+ 
+sige wait baguhin ko sa github
+ 
